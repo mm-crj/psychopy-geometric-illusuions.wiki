@@ -1,1 +1,3 @@
-Welcome to the psychopy-geometric-illusuions wiki!
+==========================================================
+Psycophysical Measurements of Geometric Optical Illusions
+==========================================================
